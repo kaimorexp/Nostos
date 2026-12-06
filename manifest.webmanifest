@@ -1,6 +1,6 @@
 {
- "name": "NOSTOS",
- "short_name": "NOSTOS",
+ "name": "Nostos",
+ "short_name": "Nostos",
  "description": "Your long way home: daily quests, journal, goals and languages.",
  "start_url": "./",
  "scope": "./",
