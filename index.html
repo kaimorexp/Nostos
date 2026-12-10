@@ -133,7 +133,6 @@ body{padding-bottom:120px}
 .vibe{display:flex;align-items:center;gap:12px;font-size:11px;line-height:1.5;color:var(--white);background:var(--ink);border:3px solid var(--sky);border-radius:14px;padding:12px;margin:14px 0;box-shadow:0 4px 0 var(--ink),0 0 20px rgba(var(--rgb),.5)}
 .vibe span{font-size:26px}.vibe small{display:block;font:700 15px Rajdhani,sans-serif;color:var(--gold);margin-top:4px;letter-spacing:0}
 .vgrid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
-.vb{text-align:left;background:var(--surf);border:3px solid var(--ink);border-radius:14px;padding:10px;color:var(--white);cursor:pointer;box-shadow:0 4px 0 var(--ink);font:700 14px/1.3 Rajdhani,sans-serif}
 .vb.on{outline:3px solid var(--white);outline-offset:2px}
 .vb b{display:block;font:9px/1.5 "Press Start 2P",monospace;margin:8px 0 5px}.vb i{display:block;height:10px;border-radius:5px}
 .stabs{display:flex;gap:6px;overflow-x:auto;padding-bottom:10px;flex:none}
@@ -224,15 +223,6 @@ button.badge{font:700 12px Rajdhani,sans-serif;color:var(--white)}.badge small{d
 .ath{width:100%;height:100%;display:grid;place-items:center;background:var(--surf);border:3px solid var(--ink);border-radius:12px;font:700 13px Rajdhani,sans-serif;color:var(--white);text-align:center;cursor:pointer}
 .imgs .mv{width:100%;max-height:260px;border-radius:10px;border:3px solid var(--ink);background:#000}
 .imgs .ma{width:100%}
-.vtime{font:30px "Press Start 2P",monospace;text-align:center;color:var(--white);margin:6px 0 12px}
-.vwave{display:flex;gap:5px;justify-content:center;align-items:center;height:56px;margin-bottom:14px}
-.vwave i{width:6px;height:10px;border-radius:3px;background:var(--sky);opacity:.5}
-.vwave.on i{animation:vw .9s ease-in-out infinite;opacity:1}.vwave i:nth-child(2n){animation-delay:.15s}.vwave i:nth-child(3n){animation-delay:.3s}
-@keyframes vw{0%,100%{height:10px}50%{height:50px}}
-.vctl{display:flex;gap:10px;justify-content:center;margin-bottom:12px}
-.vb{flex:1;display:flex;align-items:center;justify-content:center;gap:8px;font:700 16px Rajdhani,sans-serif;padding:14px 10px;border-radius:14px;border:3px solid var(--ink);background:var(--surf);color:var(--white);cursor:pointer;box-shadow:0 4px 0 var(--ink)}
-.vb.rec{background:var(--bad);color:var(--onok,var(--ink))}
-.vb:active{transform:translateY(3px);box-shadow:0 1px 0 var(--ink)}
 .cview{position:relative;background:#000;border:3px solid var(--ink);border-radius:14px;overflow:hidden;margin-bottom:12px;min-height:180px}
 .cview video,.cview img{width:100%;max-height:46vh;display:block;object-fit:contain;background:#000}
 #cvid.mirror{transform:scaleX(-1)}
@@ -262,6 +252,19 @@ button.badge{font:700 12px Rajdhani,sans-serif;color:var(--white)}.badge small{d
 .hrow small{color:var(--mute);font-size:13px}
 .jlabel{font:8px/1.6 "Press Start 2P",monospace;color:var(--sky);margin:16px 0 8px}
 .jprompts{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:4px}
+.jbar{position:relative}
+.vrec{position:absolute;left:0;right:56px;top:0;bottom:0;display:flex;align-items:center;gap:12px;padding:0 16px;background:var(--surf);border-radius:26px 0 0 26px;z-index:2}
+.vdot{flex:none;width:12px;height:12px;border-radius:50%;background:#ff4d4d;animation:vblink 1s infinite}
+@keyframes vblink{50%{opacity:.25}}
+.vrt{flex:none;font:700 20px Rajdhani,sans-serif;color:var(--white);min-width:70px}
+.vslide{flex:1;text-align:center;color:var(--mute);font:700 17px Rajdhani,sans-serif;white-space:nowrap}
+.vcan{margin-left:auto;background:none;border:0;font-size:22px;color:var(--white);cursor:pointer;padding:6px 4px}
+.vlock{position:absolute;right:0;bottom:62px;width:44px;height:84px;border-radius:22px;background:var(--surf);border:2px solid var(--bd);display:flex;align-items:flex-start;justify-content:center;padding-top:12px;font-size:20px;z-index:3}
+#mt-voice{touch-action:none;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none;transition:transform .15s,box-shadow .15s}
+#mt-voice.rec{transform:scale(1.45);box-shadow:0 0 0 10px rgba(var(--rgb),.25);position:relative;z-index:4}
+#mt-voice.lockd{transform:scale(1)}
+.ic-mic,.ic-send{display:flex;align-items:center;justify-content:center}
+.ic-send{display:none}.jgo.lockd .ic-mic{display:none}.jgo.lockd .ic-send{display:flex}
 .foot{text-align:center;font-size:8px;color:var(--bgt,var(--ink));margin-top:10px;line-height:1.8}
 </style>
 </head>
@@ -322,11 +325,14 @@ button.badge{font:700 12px Rajdhani,sans-serif;color:var(--white)}.badge small{d
   <button class="jtile" id="att" aria-label="Gallery"><svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="3"/><circle cx="9" cy="10" r="1.8"/><path d="M4 18l5-5 4 4 3-3 4 4"/></svg><b>Gallery</b><small>Photos &amp; videos</small></button>
  </div>
  <div class="jbar">
+  <div class="vrec" id="vrec" style="display:none"><i class="vdot"></i><span class="vrt" id="vt">0:00,0</span><span class="vslide" id="vslide">‹ Slide to cancel</span><button class="vcan" id="vcan" style="display:none" aria-label="Cancel recording">🗑</button></div>
+  <div class="vlock" id="vlock" style="display:none">🔒</div>
   <button class="jclip" id="jclip" aria-label="Attach"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5l-8.6 8.6a5 5 0 01-7-7l9-9a3.3 3.3 0 014.7 4.7l-9 9a1.7 1.7 0 01-2.4-2.4l8.3-8.3"/></svg></button>
   <textarea id="jtxt" rows="1" placeholder="Write about today…"></textarea>
-  <button class="jgo" id="mt-voice" aria-label="Voice log"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0014 0M12 18v3"/></svg></button>
+  <button class="jgo" id="mt-voice" aria-label="Hold to record a voice log"><span class="ic-mic"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0014 0M12 18v3"/></svg></span><span class="ic-send"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M5 12l7-7 7 7"/></svg></span></button>
   <button class="jgo" id="jsave" aria-label="Save to log" style="display:none"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M5 12l7-7 7 7"/></svg></button>
  </div>
+ <div class="merr" id="vmsg"></div>
  <input type="file" id="attf" accept="image/*,video/*" multiple style="display:none"></div>
 </div>
 
@@ -389,7 +395,7 @@ button.badge{font:700 12px Rajdhani,sans-serif;color:var(--white)}.badge small{d
 
 <div class="modal" id="setmodal"><div class="card">
  <h2 class="px" style="margin:0 0 10px">SETTINGS</h2>
- <div class="stabs" id="stabs"><button data-st="acct">👤 ACCOUNT</button><button data-st="theme">🎨 THEMES</button><button data-st="tabs">↕️ TABS</button><button data-st="tasks">✅ TRIALS</button><button data-st="goals">🎯 GOALS</button><button data-st="remind">🔔 DAILY REMINDERS</button><button data-st="words">🌍 WORDS</button><button data-st="bk">🛡️ BACKUP</button></div>
+ <div class="stabs" id="stabs"><button data-st="acct">👤 ACCOUNT</button><button data-st="theme">🎨 THEMES</button><button data-st="tasks">✅ TRIALS</button><button data-st="goals">🎯 GOALS</button><button data-st="remind">🔔 DAILY REMINDERS</button><button data-st="words">🌍 WORDS</button><button data-st="bk">🛡️ BACKUP</button></div>
  <div class="sbody">
   <div class="sp" data-sp="acct"><div id="acct" style="margin-bottom:8px"></div>
    <div class="srow" id="lockbar"><button data-lk="fp">☝️ FINGERPRINT</button><button data-lk="none">🚫 NO LOCK</button></div>
@@ -399,7 +405,6 @@ button.badge{font:700 12px Rajdhani,sans-serif;color:var(--white)}.badge small{d
    <button class="btn px w" id="permb" style="margin-top:14px">🎥 CAMERA &amp; MIC ACCESS</button></div>
   <div class="sp" data-sp="theme"><div class="vgrid" id="swatches"></div>
    <label style="margin-top:14px">Custom color<input id="tcol" type="color" style="height:46px;padding:4px"></label></div>
-  <div class="sp" data-sp="tabs"><div class="mtm">Move tabs up or down here, or press and hold any tab at the bottom for 2 seconds and drag it where you want. The first tab opens when you start the app.</div><div id="tabset"></div></div>
   <div class="sp" data-sp="tasks"><div id="taskset"></div><button class="btn px w" id="tadd">＋ ADD TASK</button></div>
   <div class="sp" data-sp="goals"><h2 class="px">MY TASKS</h2><div class="chips" id="smfilt"></div><div class="mtm" id="smtsum"></div><div id="smtlist"></div>
    <button class="btn px" id="smtnew">＋ NEW TASK</button>
@@ -470,19 +475,6 @@ button.badge{font:700 12px Rajdhani,sans-serif;color:var(--white)}.badge small{d
  <button class="btn px" id="qsave">SAVE</button>
  <button class="btn px w" id="qdel">🗑 DELETE</button>
  <button class="btn px w" id="qcl">CLOSE</button></div></div>
-<div class="modal" id="vmodal"><div class="card">
- <h2 class="px">🎙️ VOICE LOG</h2>
- <div class="vtime" id="vtime">00:00</div>
- <div class="vwave" id="vwave"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
- <div class="vctl" id="vctl"><button class="vb rec" id="vrec">● RECORD</button><button class="vb" id="vpause">⏸ PAUSE</button><button class="vb" id="vstop">■ STOP</button></div>
- <label id="vtrw" style="display:none"><span style="display:flex;gap:8px;align-items:center"><input type="checkbox" id="vtr" style="width:auto;margin:0"> Transcribe to text (if your browser supports it)</span></label>
- <div id="vprev" style="display:none"><audio id="vaud" controls style="width:100%"></audio>
-  <label style="margin-top:10px">Note (optional)<textarea id="vnote" rows="3"></textarea></label>
-  <button class="btn px gold" id="vsave">SAVE VOICE LOG</button>
-  <button class="btn px w" id="vredo">🔁 RE-RECORD</button>
-  <button class="btn px w" id="vdisc">🗑 DISCARD</button></div>
- <div class="merr" id="vmsg"></div>
- <button class="btn px w" id="vcl">CLOSE</button></div></div>
 <div class="modal" id="cmodal"><div class="card">
  <h2 class="px">📷 CAMERA</h2>
  <div class="cview"><video id="cvid" autoplay playsinline muted></video><img id="cpic" alt="" style="display:none"><video id="cprev" controls playsinline style="display:none"></video><div class="cbadge" id="crec" style="display:none">● REC 00:00</div></div>
@@ -558,7 +550,7 @@ if(!S.ach)S.ach=[];
 S.ach=S.ach.filter(function(a){var o={a1:"$8.6K Payouts",a2:"Moved Out",a3:"Gym Habit",a4:"2018 Goals"};return o[a.id]!==a.t});
 function uid(){return Date.now().toString(36)+Math.random().toString(36).slice(2,6)}
 var FN={d:"DAILY",w:"WEEKLY",m:"MONTHLY",y:"YEARLY"},SN={a:"ACTIVE",p:"PAUSED",x:"ARCHIVED"},VIEW="a",ED=null,EF="d",ES="a",EX=false;
-var VER="3.4 · voice, camera & gallery logs, expiring tasks, quick-tap chips, daily reminders";
+var VER="3.5 · Telegram-style voice notes: hold, slide to cancel, slide up to lock, studio-quality audio";
 var CALM=null,CALD="",CALP="";
 var MN=["January","February","March","April","May","June","July","August","September","October","November","December"];
 var CATS=["Faith","Body","Mind","Money","Life"];
@@ -741,7 +733,6 @@ function setW(){$("wtog").textContent=S.wordsOn===false?"📖 WORDS TAB: OFF":"�
 function setUI(){var x=me();setW();remUI();try{if(navigator.storage&&navigator.storage.estimate)navigator.storage.estimate().then(function(e){$("stor").textContent="Media on this device: "+(e.usage/1048576).toFixed(1)+" MB used"+(e.quota?" of "+Math.round(e.quota/1048576)+" MB":"")},function(){})}catch(x2){}
  $("acct").textContent="Signed in as "+(CUR||"")+" · lock: "+(x.cred?"Fingerprint":x.pin?"PIN":"none");$("ver").textContent="App version "+VER;
  $("swatches").innerHTML=THEMES.map(function(t){return '<button class="vb'+(S.cfg.theme==t.h?' on':'')+'" data-c="'+t.h+'"><i style="background:linear-gradient(90deg,'+t.h+' 70%,'+t.c+' 70%)"></i><b>'+t.e+' '+t.n+'</b>'+t.t+'</button>'}).join("");$("tcol").value=S.cfg.theme;
- $("tabset").innerHTML=S.cfg.tabs.map(function(i,ix){return '<div class="srow"><span class="sl">'+TD[i][0]+' '+TD[i][1]+'</span><button data-tu="'+ix+'">↑</button><button data-td="'+ix+'">↓</button></div>'}).join("");
  $("taskset").innerHTML=Q.map(function(q,ix){return '<div class="srow"><input class="ei" data-te="'+ix+'" value="'+esc(q[1])+'" maxlength="4"><input class="el" data-tl="'+ix+'" value="'+esc(q[2])+'" maxlength="40"><button data-ku="'+ix+'">↑</button><button data-kd="'+ix+'">↓</button><button data-kx="'+ix+'">✕</button></div>'}).join("")}
 function swap(a,i,j){if(j<0||j>=a.length)return;var t=a[i];a[i]=a[j];a[j]=t}
 $("setb").addEventListener("click",function(){setUI();showST(STAB);$("setmodal").classList.add("show")});
@@ -754,8 +745,6 @@ $("setmodal").addEventListener("click",function(e){var t=e.target,v;
  if(t.closest("#wtog")){S.wordsOn=(S.wordsOn===false);save();buildNav();render();if(S.wordsOn===false&&String(CURT)=="2")go(String(S.cfg.tabs.filter(function(i){return i!=2})[0]));setW();return}
  var lg=t.closest("[data-lg]");if(lg){var lk=lg.getAttribute("data-lg"),la=S.langs||(S.langs=[]),lx=la.indexOf(lk);if(lx<0)la.push(lk);else la.splice(lx,1);save();daily();setW();return}
  var c=t.closest("[data-c]");if(c){S.cfg.theme=c.getAttribute("data-c");applyTheme(S.cfg.theme);save();setUI();return}
- if((v=g("data-tu"))!=null){swap(S.cfg.tabs,v,v-1);save();buildNav();setUI();return}
- if((v=g("data-td"))!=null){swap(S.cfg.tabs,v,v+1);save();buildNav();setUI();return}
  if((v=g("data-ku"))!=null){swap(Q,v,v-1);save();render();setUI();return}
  if((v=g("data-kd"))!=null){swap(Q,v,v+1);save();render();setUI();return}
  if((v=g("data-kx"))!=null){var bx=t.closest("[data-kx]");if(bx.getAttribute("data-s")){var qid=Q[v][0];if(qid!="journal"&&qid!="word"){for(var dd in S.d){if(S.d[dd][qid])S.xpb=(S.xpb||0)+20}}Q.splice(v,1);save();render();setUI()}else{bx.setAttribute("data-s","1");bx.textContent="SURE?"}return}
@@ -994,26 +983,40 @@ function applyTabOrder(visible){var all=S.cfg.tabs.map(String),hidden=all.filter
  box.addEventListener("pointerup",function(){end(true)});box.addEventListener("pointercancel",function(){end(false)});box.addEventListener("pointerleave",function(){end(true)});
  box.addEventListener("contextmenu",function(e){e.preventDefault()});
 })();
-var VR={rec:null,st:null,ch:[],t0:0,acc:0,iv:null,state:"idle",blob:null,type:"",url:"",sr:null,tr:"",dur:0};
-function vmsg(t){$("vmsg").textContent=t||""}
-function vEl(){return VR.acc+(VR.state=="rec"?Date.now()-VR.t0:0)}
-function vUI(){var s=VR.state,act=(s=="rec"||s=="pause");$("vtime").textContent=clk(vEl()/1000);$("vrec").style.display=s=="idle"?"flex":"none";$("vpause").style.display=act?"flex":"none";$("vstop").style.display=act?"flex":"none";$("vpause").textContent=s=="pause"?"▶ RESUME":"⏸ PAUSE";$("vwave").className="vwave"+(s=="rec"?" on":"");$("vprev").style.display=s=="done"?"block":"none";$("vctl").style.display=s=="done"?"none":"flex";$("vtrw").style.display=(s=="idle"&&(window.SpeechRecognition||window.webkitSpeechRecognition))?"block":"none"}
-function vRel(){if(VR.st){VR.st.getTracks().forEach(function(t){t.stop()});VR.st=null}}
-function vTrStart(){if(!$("vtr").checked)return;var SR=window.SpeechRecognition||window.webkitSpeechRecognition;if(!SR)return;try{var sr=new SR();sr.continuous=true;sr.interimResults=false;sr.lang=navigator.language||"en-US";sr.onresult=function(e){for(var i=e.resultIndex;i<e.results.length;i++)if(e.results[i].isFinal)VR.tr+=e.results[i][0].transcript+" "};sr.onend=function(){if(VR.state=="rec"&&VR.sr===sr){try{sr.start()}catch(x){}}};sr.onerror=function(){};VR.sr=sr;sr.start()}catch(e){}}
-function vTrStop(){var sr=VR.sr;VR.sr=null;if(sr){try{sr.stop()}catch(e){}}}
-function vStart(){if(!navigator.mediaDevices||!navigator.mediaDevices.getUserMedia||!window.MediaRecorder){vmsg("Voice recording isn’t supported on this device or browser.");return Promise.resolve()}
- vmsg("");return navigator.mediaDevices.getUserMedia({audio:true}).then(function(st){VR.st=st;VR.ch=[];VR.tr="";var mt=pickMime(["audio/webm;codecs=opus","audio/webm","audio/mp4","audio/ogg;codecs=opus"]),r;
-  try{r=mt?new MediaRecorder(st,{mimeType:mt}):new MediaRecorder(st)}catch(e){vmsg("This browser can’t record audio.");vRel();return}
-  VR.rec=r;r.ondataavailable=function(e){if(e.data&&e.data.size)VR.ch.push(e.data)};r.onstop=vDone;r.start(1000);VR.state="rec";VR.t0=Date.now();VR.acc=0;clearInterval(VR.iv);VR.iv=setInterval(vUI,250);vTrStart();vUI()},function(e){vmsg(mErr(e,"microphone"))})}
-function vPause(){if(VR.state=="rec"){if(!VR.rec.pause){vmsg("Pausing isn’t supported on this browser.");return}VR.rec.pause();VR.acc+=Date.now()-VR.t0;VR.state="pause";vTrStop()}else if(VR.state=="pause"){VR.rec.resume();VR.t0=Date.now();VR.state="rec";vTrStart()}vUI()}
-function vStop(){if(VR.state!="rec"&&VR.state!="pause")return;if(VR.state=="rec")VR.acc+=Date.now()-VR.t0;VR.state="stopping";vTrStop();clearInterval(VR.iv);try{VR.rec.stop()}catch(e){vDone()}}
-function vDone(){var ty=(VR.rec&&VR.rec.mimeType)||"audio/webm";VR.blob=new Blob(VR.ch,{type:ty});VR.type=ty;VR.dur=VR.acc/1000;vRel();if(VR.url){try{URL.revokeObjectURL(VR.url)}catch(e){}}VR.url=URL.createObjectURL(VR.blob);$("vaud").src=VR.url;$("vnote").value=(VR.tr||"").trim();VR.state="done";vUI()}
-function vReset(){clearInterval(VR.iv);vTrStop();if(VR.rec&&(VR.state=="rec"||VR.state=="pause")){VR.rec.onstop=null;try{VR.rec.stop()}catch(e){}}vRel();if(VR.url){try{URL.revokeObjectURL(VR.url)}catch(e){}}VR={rec:null,st:null,ch:[],t0:0,acc:0,iv:null,state:"idle",blob:null,type:"",url:"",sr:null,tr:"",dur:0};vmsg("");vUI()}
-function vClose(){vReset();$("vmodal").classList.remove("show")}
-$("mt-voice").addEventListener("click",function(){vReset();if(!navigator.mediaDevices||!navigator.mediaDevices.getUserMedia||!window.MediaRecorder)vmsg("Voice recording isn’t supported on this device or browser.");$("vmodal").classList.add("show")});
-$("vrec").addEventListener("click",vStart);$("vpause").addEventListener("click",vPause);$("vstop").addEventListener("click",vStop);
-$("vredo").addEventListener("click",function(){vReset();vStart()});$("vdisc").addEventListener("click",vReset);$("vcl").addEventListener("click",vClose);
-$("vsave").addEventListener("click",function(){if(!VR.blob)return;var b=this;storeRec(VR.blob,"a",VR.type,{dur:VR.dur}).then(function(id){var isNew=pushEntry($("vnote").value.trim()||"🎙️ Voice log",0,[id]);pop(b,isNew?"+30 XP · IN VAULT":"SAVED TO VAULT");vClose()},function(){vmsg("Couldn’t save. Your storage may be full.")})});
+var VR={st:null,rec:null,ch:[],t0:0,state:"idle",hold:false,locked:false,cancel:false,save:false,dur:0,iv:null,seq:0},VG={x:0,y:0,on:false,tapSend:false},VMT=null;
+function clkT(ms){var t=Math.floor(ms/100),sec=Math.floor(t/10);return Math.floor(sec/60)+":"+("0"+(sec%60)).slice(-2)+","+(t%10)}
+function vMsg(t){$("vmsg").textContent=t||"";clearTimeout(VMT);if(t)VMT=setTimeout(function(){$("vmsg").textContent=""},4500)}
+function buzz(p){try{if(navigator.vibrate)navigator.vibrate(p)}catch(e){}}
+function vRelease(){if(VR.st){VR.st.getTracks().forEach(function(t){t.stop()});VR.st=null}}
+function vUI(){var on=VR.state=="rec",lk=VR.locked&&on;$("vrec").style.display=on?"flex":"none";$("vlock").style.display=(on&&!lk)?"flex":"none";$("vcan").style.display=lk?"block":"none";$("vslide").style.display=lk?"none":"block";$("mt-voice").className="jgo"+(on?(lk?" rec lockd":" rec"):"");if(on&&!lk){$("vslide").style.transform="";$("vslide").style.opacity="1"}}
+function vConstraints(){return {audio:{channelCount:1,sampleRate:48000,sampleSize:16,echoCancellation:false,noiseSuppression:false,autoGainControl:true}}}
+function vBegin(){if(!navigator.mediaDevices||!navigator.mediaDevices.getUserMedia||!window.MediaRecorder){vMsg("Voice recording isn’t supported on this device or browser.");VG.on=false;VR.hold=false;return}
+ VR.state="starting";var tk=++VR.seq,gum=navigator.mediaDevices.getUserMedia.bind(navigator.mediaDevices);vMsg("");
+ gum(vConstraints()).catch(function(e){if(e&&e.name=="OverconstrainedError")return gum({audio:true});throw e}).then(function(st){
+  if(VR.seq!=tk||VR.state!="starting"){st.getTracks().forEach(function(t){t.stop()});return}
+  if(!VR.hold&&!VR.locked){st.getTracks().forEach(function(t){t.stop()});VR.state="idle";if(!VR.cancel)vMsg("Hold the mic to record.");return}
+  vRecord(st)},function(e){VR.state="idle";VG.on=false;VR.hold=false;vMsg(mErr(e,"microphone"))})}
+function vRecord(st){VR.st=st;VR.ch=[];var mt=pickMime(["audio/webm;codecs=opus","audio/ogg;codecs=opus","audio/mp4;codecs=mp4a.40.2","audio/mp4","audio/webm"]),r,opts={audioBitsPerSecond:128000};if(mt)opts.mimeType=mt;
+ try{r=new MediaRecorder(st,opts)}catch(e){try{r=new MediaRecorder(st)}catch(e2){vRelease();VR.state="idle";vMsg("This browser can’t record audio.");return}}
+ VR.rec=r;r.ondataavailable=function(e){if(e.data&&e.data.size)VR.ch.push(e.data)};r.onstop=vEnd;r.start(250);VR.t0=Date.now();VR.state="rec";VR.save=false;buzz(25);clearInterval(VR.iv);VR.iv=setInterval(function(){$("vt").textContent=clkT(Date.now()-VR.t0)},100);$("vt").textContent="0:00,0";vUI()}
+function vFinish(save){if(VR.state!="rec")return;VR.save=!!save;VR.dur=(Date.now()-VR.t0)/1000;VR.state="stopping";clearInterval(VR.iv);if(!save)buzz([20,30,20]);try{VR.rec.stop()}catch(e){vEnd()}}
+function vEnd(){var ty=(VR.rec&&VR.rec.mimeType)||"audio/webm",chunks=VR.ch,save=VR.save,dur=VR.dur;vRelease();VR.state="idle";VR.rec=null;VR.ch=[];VR.hold=false;VR.locked=false;VG.on=false;vUI();
+ if(!save)return;if(dur<0.7){vMsg("Hold the mic to record.");return}
+ var blob=new Blob(chunks,{type:ty}),b=$("mt-voice");storeRec(blob,"a",ty,{dur:dur}).then(function(id){var isNew=pushEntry("🎙️ Voice log",0,[id]);pop(b,isNew?"+30 XP · IN VAULT":"SAVED TO VAULT")},function(){vMsg("Couldn’t save. Your storage may be full.")})}
+function vDrag(dx,dy){if(VR.state!="rec"||VR.locked)return;
+ if(dx<0){$("vslide").style.transform="translateX("+Math.max(dx,-140)+"px)";$("vslide").style.opacity=String(Math.max(0,1+dx/150))}
+ if(dx<-110){VG.on=false;VR.hold=false;vFinish(false);return}
+ if(dy<-70){VR.locked=true;VG.on=false;VR.hold=false;buzz(30);vUI()}}
+function vUp(){if(VG.tapSend){VG.tapSend=false;vFinish(true);return}if(!VG.on)return;VG.on=false;VR.hold=false;if(VR.state=="rec"&&!VR.locked)vFinish(true)}
+(function(){var b=$("mt-voice");
+ b.addEventListener("pointerdown",function(e){if(e.preventDefault)e.preventDefault();try{this.setPointerCapture(e.pointerId)}catch(x){}
+  if(VR.locked&&VR.state=="rec"){VG.tapSend=true;return}
+  if(VR.state!="idle")return;VG.x=e.clientX;VG.y=e.clientY;VG.on=true;VG.tapSend=false;VR.hold=true;VR.locked=false;VR.cancel=false;vBegin()});
+ b.addEventListener("pointermove",function(e){if(!VG.on)return;if(VR.state=="starting"){if(e.clientX-VG.x<-110)VR.cancel=true;return}vDrag(e.clientX-VG.x,e.clientY-VG.y)});
+ b.addEventListener("pointerup",vUp);b.addEventListener("pointercancel",vUp);
+ b.addEventListener("contextmenu",function(e){e.preventDefault()});
+ $("vcan").addEventListener("click",function(){vFinish(false)});
+ document.addEventListener("visibilitychange",function(){if(document.hidden&&VR.state=="rec")vFinish(true)})})();
 var CM={st:null,mode:"p",face:"environment",rec:null,ch:[],blob:null,type:"",kind:"",url:"",t0:0,iv:null,recording:false};
 function cmsg(t){$("cmsg").textContent=t||""}
 function cRel(){clearInterval(CM.iv);if(CM.st){CM.st.getTracks().forEach(function(t){t.stop()});CM.st=null}try{$("cvid").srcObject=null}catch(e){}}
