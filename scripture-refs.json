@@ -1,0 +1,835 @@
+{
+ "christian": [
+  {
+   "ref": "John 3:16",
+   "themes": [
+    "faith"
+   ]
+  },
+  {
+   "ref": "Hebrews 11:1",
+   "themes": [
+    "faith"
+   ]
+  },
+  {
+   "ref": "Proverbs 3:5-6",
+   "themes": [
+    "faith",
+    "wisdom"
+   ]
+  },
+  {
+   "ref": "Isaiah 41:10",
+   "themes": [
+    "faith"
+   ]
+  },
+  {
+   "ref": "Joshua 1:9",
+   "themes": [
+    "perseverance"
+   ]
+  },
+  {
+   "ref": "Philippians 4:13",
+   "themes": [
+    "perseverance"
+   ]
+  },
+  {
+   "ref": "Galatians 6:9",
+   "themes": [
+    "perseverance"
+   ]
+  },
+  {
+   "ref": "Isaiah 40:31",
+   "themes": [
+    "patience"
+   ]
+  },
+  {
+   "ref": "Psalm 37:7",
+   "themes": [
+    "patience"
+   ]
+  },
+  {
+   "ref": "Romans 12:12",
+   "themes": [
+    "patience",
+    "hope"
+   ]
+  },
+  {
+   "ref": "Ephesians 4:32",
+   "themes": [
+    "forgiveness"
+   ]
+  },
+  {
+   "ref": "Colossians 3:13",
+   "themes": [
+    "forgiveness"
+   ]
+  },
+  {
+   "ref": "1 John 1:9",
+   "themes": [
+    "forgiveness"
+   ]
+  },
+  {
+   "ref": "Psalm 103:12",
+   "themes": [
+    "forgiveness"
+   ]
+  },
+  {
+   "ref": "Matthew 6:14",
+   "themes": [
+    "forgiveness"
+   ]
+  },
+  {
+   "ref": "Luke 6:37",
+   "themes": [
+    "forgiveness"
+   ]
+  },
+  {
+   "ref": "Isaiah 1:18",
+   "themes": [
+    "forgiveness"
+   ]
+  },
+  {
+   "ref": "Micah 7:19",
+   "themes": [
+    "forgiveness"
+   ]
+  },
+  {
+   "ref": "Romans 15:13",
+   "themes": [
+    "hope"
+   ]
+  },
+  {
+   "ref": "Jeremiah 29:11",
+   "themes": [
+    "hope"
+   ]
+  },
+  {
+   "ref": "Lamentations 3:22-23",
+   "themes": [
+    "hope"
+   ]
+  },
+  {
+   "ref": "Psalm 42:11",
+   "themes": [
+    "hope"
+   ]
+  },
+  {
+   "ref": "Psalm 30:5",
+   "themes": [
+    "hope"
+   ]
+  },
+  {
+   "ref": "Psalm 121:1-2",
+   "themes": [
+    "hope"
+   ]
+  },
+  {
+   "ref": "Matthew 11:28",
+   "themes": [
+    "hope"
+   ]
+  },
+  {
+   "ref": "Hebrews 6:19",
+   "themes": [
+    "hope"
+   ]
+  },
+  {
+   "ref": "Psalm 31:24",
+   "themes": [
+    "hope"
+   ]
+  },
+  {
+   "ref": "Proverbs 4:7",
+   "themes": [
+    "wisdom"
+   ]
+  },
+  {
+   "ref": "James 1:5",
+   "themes": [
+    "wisdom"
+   ]
+  },
+  {
+   "ref": "Proverbs 9:10",
+   "themes": [
+    "wisdom"
+   ]
+  },
+  {
+   "ref": "Proverbs 1:7",
+   "themes": [
+    "wisdom"
+   ]
+  },
+  {
+   "ref": "Proverbs 2:6",
+   "themes": [
+    "wisdom"
+   ]
+  },
+  {
+   "ref": "Proverbs 19:20",
+   "themes": [
+    "wisdom"
+   ]
+  },
+  {
+   "ref": "Hebrews 12:11",
+   "themes": [
+    "discipline"
+   ]
+  },
+  {
+   "ref": "2 Timothy 1:7",
+   "themes": [
+    "discipline"
+   ]
+  },
+  {
+   "ref": "Proverbs 21:5",
+   "themes": [
+    "discipline"
+   ]
+  },
+  {
+   "ref": "Colossians 3:23",
+   "themes": [
+    "discipline"
+   ]
+  },
+  {
+   "ref": "1 Corinthians 9:24",
+   "themes": [
+    "discipline"
+   ]
+  },
+  {
+   "ref": "Proverbs 12:1",
+   "themes": [
+    "discipline"
+   ]
+  },
+  {
+   "ref": "Proverbs 13:4",
+   "themes": [
+    "discipline"
+   ]
+  },
+  {
+   "ref": "Proverbs 16:3",
+   "themes": [
+    "discipline",
+    "faith"
+   ]
+  },
+  {
+   "ref": "James 1:12",
+   "themes": [
+    "perseverance"
+   ]
+  },
+  {
+   "ref": "Romans 5:3-4",
+   "themes": [
+    "perseverance"
+   ]
+  },
+  {
+   "ref": "Hebrews 12:1",
+   "themes": [
+    "perseverance"
+   ]
+  },
+  {
+   "ref": "Philippians 3:14",
+   "themes": [
+    "perseverance"
+   ]
+  },
+  {
+   "ref": "2 Timothy 4:7",
+   "themes": [
+    "perseverance"
+   ]
+  },
+  {
+   "ref": "Deuteronomy 31:6",
+   "themes": [
+    "perseverance"
+   ]
+  },
+  {
+   "ref": "1 Corinthians 15:58",
+   "themes": [
+    "perseverance"
+   ]
+  },
+  {
+   "ref": "Romans 8:37",
+   "themes": [
+    "perseverance"
+   ]
+  },
+  {
+   "ref": "James 1:2-4",
+   "themes": [
+    "perseverance"
+   ]
+  },
+  {
+   "ref": "Hebrews 10:36",
+   "themes": [
+    "patience"
+   ]
+  },
+  {
+   "ref": "Psalm 40:1",
+   "themes": [
+    "patience"
+   ]
+  },
+  {
+   "ref": "Romans 8:25",
+   "themes": [
+    "patience"
+   ]
+  },
+  {
+   "ref": "Psalm 130:5",
+   "themes": [
+    "patience",
+    "hope"
+   ]
+  },
+  {
+   "ref": "Psalm 126:5",
+   "themes": [
+    "perseverance",
+    "hope"
+   ]
+  },
+  {
+   "ref": "Romans 8:28",
+   "themes": [
+    "faith"
+   ]
+  },
+  {
+   "ref": "Psalm 23:1",
+   "themes": [
+    "faith"
+   ]
+  },
+  {
+   "ref": "Psalm 46:1",
+   "themes": [
+    "faith"
+   ]
+  },
+  {
+   "ref": "Matthew 6:33",
+   "themes": [
+    "faith"
+   ]
+  },
+  {
+   "ref": "Isaiah 26:3",
+   "themes": [
+    "faith"
+   ]
+  },
+  {
+   "ref": "Psalm 27:1",
+   "themes": [
+    "faith"
+   ]
+  },
+  {
+   "ref": "Psalm 37:5",
+   "themes": [
+    "faith"
+   ]
+  },
+  {
+   "ref": "Psalm 56:3",
+   "themes": [
+    "faith"
+   ]
+  },
+  {
+   "ref": "2 Corinthians 5:7",
+   "themes": [
+    "faith"
+   ]
+  },
+  {
+   "ref": "Mark 11:24",
+   "themes": [
+    "faith"
+   ]
+  },
+  {
+   "ref": "1 Peter 5:7",
+   "themes": [
+    "faith"
+   ]
+  },
+  {
+   "ref": "Psalm 55:22",
+   "themes": [
+    "faith"
+   ]
+  },
+  {
+   "ref": "Philippians 4:6-7",
+   "themes": [
+    "faith",
+    "hope"
+   ]
+  },
+  {
+   "ref": "Psalm 34:18",
+   "themes": [
+    "hope"
+   ]
+  },
+  {
+   "ref": "Psalm 119:105",
+   "themes": [
+    "wisdom"
+   ]
+  },
+  {
+   "ref": "Romans 12:21",
+   "themes": [
+    "perseverance"
+   ]
+  },
+  {
+   "ref": "Hebrews 10:23",
+   "themes": [
+    "faith"
+   ]
+  }
+ ],
+ "muslim": [
+  {
+   "ref": "2:153",
+   "themes": [
+    "patience",
+    "perseverance"
+   ]
+  },
+  {
+   "ref": "3:200",
+   "themes": [
+    "patience",
+    "perseverance"
+   ]
+  },
+  {
+   "ref": "39:10",
+   "themes": [
+    "patience"
+   ]
+  },
+  {
+   "ref": "8:46",
+   "themes": [
+    "patience",
+    "perseverance"
+   ]
+  },
+  {
+   "ref": "11:115",
+   "themes": [
+    "patience"
+   ]
+  },
+  {
+   "ref": "16:127",
+   "themes": [
+    "patience"
+   ]
+  },
+  {
+   "ref": "94:5-6",
+   "themes": [
+    "patience",
+    "hope"
+   ]
+  },
+  {
+   "ref": "103:1-3",
+   "themes": [
+    "patience",
+    "faith"
+   ]
+  },
+  {
+   "ref": "20:132",
+   "themes": [
+    "patience",
+    "discipline"
+   ]
+  },
+  {
+   "ref": "70:5",
+   "themes": [
+    "patience"
+   ]
+  },
+  {
+   "ref": "2:155",
+   "themes": [
+    "patience"
+   ]
+  },
+  {
+   "ref": "31:17",
+   "themes": [
+    "patience",
+    "discipline"
+   ]
+  },
+  {
+   "ref": "42:43",
+   "themes": [
+    "patience",
+    "forgiveness"
+   ]
+  },
+  {
+   "ref": "14:7",
+   "themes": [
+    "gratitude"
+   ]
+  },
+  {
+   "ref": "2:152",
+   "themes": [
+    "gratitude"
+   ]
+  },
+  {
+   "ref": "16:18",
+   "themes": [
+    "gratitude",
+    "mercy"
+   ]
+  },
+  {
+   "ref": "31:12",
+   "themes": [
+    "gratitude",
+    "wisdom"
+   ]
+  },
+  {
+   "ref": "27:40",
+   "themes": [
+    "gratitude"
+   ]
+  },
+  {
+   "ref": "93:11",
+   "themes": [
+    "gratitude"
+   ]
+  },
+  {
+   "ref": "55:13",
+   "themes": [
+    "gratitude"
+   ]
+  },
+  {
+   "ref": "2:172",
+   "themes": [
+    "gratitude"
+   ]
+  },
+  {
+   "ref": "39:53",
+   "themes": [
+    "mercy",
+    "forgiveness",
+    "hope"
+   ]
+  },
+  {
+   "ref": "7:156",
+   "themes": [
+    "mercy"
+   ]
+  },
+  {
+   "ref": "21:107",
+   "themes": [
+    "mercy"
+   ]
+  },
+  {
+   "ref": "15:56",
+   "themes": [
+    "mercy",
+    "hope"
+   ]
+  },
+  {
+   "ref": "12:87",
+   "themes": [
+    "hope",
+    "faith"
+   ]
+  },
+  {
+   "ref": "2:218",
+   "themes": [
+    "hope",
+    "perseverance"
+   ]
+  },
+  {
+   "ref": "17:24",
+   "themes": [
+    "mercy"
+   ]
+  },
+  {
+   "ref": "3:159",
+   "themes": [
+    "mercy",
+    "trust"
+   ]
+  },
+  {
+   "ref": "13:28",
+   "themes": [
+    "faith",
+    "trust"
+   ]
+  },
+  {
+   "ref": "9:51",
+   "themes": [
+    "faith",
+    "trust"
+   ]
+  },
+  {
+   "ref": "3:173",
+   "themes": [
+    "faith",
+    "trust"
+   ]
+  },
+  {
+   "ref": "49:15",
+   "themes": [
+    "faith"
+   ]
+  },
+  {
+   "ref": "48:4",
+   "themes": [
+    "faith"
+   ]
+  },
+  {
+   "ref": "23:1-2",
+   "themes": [
+    "faith",
+    "discipline"
+   ]
+  },
+  {
+   "ref": "8:2",
+   "themes": [
+    "faith",
+    "trust"
+   ]
+  },
+  {
+   "ref": "42:40",
+   "themes": [
+    "forgiveness"
+   ]
+  },
+  {
+   "ref": "7:199",
+   "themes": [
+    "forgiveness"
+   ]
+  },
+  {
+   "ref": "4:110",
+   "themes": [
+    "forgiveness"
+   ]
+  },
+  {
+   "ref": "71:10",
+   "themes": [
+    "forgiveness"
+   ]
+  },
+  {
+   "ref": "5:39",
+   "themes": [
+    "forgiveness"
+   ]
+  },
+  {
+   "ref": "11:90",
+   "themes": [
+    "forgiveness"
+   ]
+  },
+  {
+   "ref": "4:149",
+   "themes": [
+    "forgiveness"
+   ]
+  },
+  {
+   "ref": "3:135",
+   "themes": [
+    "forgiveness"
+   ]
+  },
+  {
+   "ref": "24:22",
+   "themes": [
+    "forgiveness"
+   ]
+  },
+  {
+   "ref": "3:139",
+   "themes": [
+    "perseverance",
+    "hope"
+   ]
+  },
+  {
+   "ref": "47:7",
+   "themes": [
+    "perseverance"
+   ]
+  },
+  {
+   "ref": "29:69",
+   "themes": [
+    "perseverance"
+   ]
+  },
+  {
+   "ref": "3:146",
+   "themes": [
+    "perseverance"
+   ]
+  },
+  {
+   "ref": "46:13",
+   "themes": [
+    "perseverance",
+    "faith"
+   ]
+  },
+  {
+   "ref": "8:45",
+   "themes": [
+    "perseverance"
+   ]
+  },
+  {
+   "ref": "41:30",
+   "themes": [
+    "perseverance",
+    "faith"
+   ]
+  },
+  {
+   "ref": "65:3",
+   "themes": [
+    "trust"
+   ]
+  },
+  {
+   "ref": "9:129",
+   "themes": [
+    "trust"
+   ]
+  },
+  {
+   "ref": "25:58",
+   "themes": [
+    "trust"
+   ]
+  },
+  {
+   "ref": "14:12",
+   "themes": [
+    "trust"
+   ]
+  },
+  {
+   "ref": "12:67",
+   "themes": [
+    "trust"
+   ]
+  },
+  {
+   "ref": "39:36",
+   "themes": [
+    "trust"
+   ]
+  },
+  {
+   "ref": "11:123",
+   "themes": [
+    "trust"
+   ]
+  },
+  {
+   "ref": "8:61",
+   "themes": [
+    "trust"
+   ]
+  },
+  {
+   "ref": "2:286",
+   "themes": [
+    "perseverance",
+    "mercy"
+   ]
+  }
+ ]
+}

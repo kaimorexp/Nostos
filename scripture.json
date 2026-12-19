@@ -1,0 +1,495 @@
+{
+ "version": 1,
+ "generated": "seed",
+ "christian": {
+  "translation": "King James Version (KJV)",
+  "short": "KJV",
+  "license": "Public domain",
+  "source": "Starter set. Replaced by the verified build (see SCRIPTURE-SETUP.txt)",
+  "origin": "seed-unverified",
+  "items": [
+   {
+    "ref": "John 3:16",
+    "book": "John",
+    "ch": 3,
+    "v": "16",
+    "text": "For God so loved the world, that he gave his only begotten Son, that whosoever believeth in him should not perish, but have everlasting life.",
+    "themes": [
+     "faith"
+    ]
+   },
+   {
+    "ref": "Hebrews 11:1",
+    "book": "Hebrews",
+    "ch": 11,
+    "v": "1",
+    "text": "Now faith is the substance of things hoped for, the evidence of things not seen.",
+    "themes": [
+     "faith"
+    ]
+   },
+   {
+    "ref": "Proverbs 3:5-6",
+    "book": "Proverbs",
+    "ch": 3,
+    "v": "5-6",
+    "text": "Trust in the LORD with all thine heart; and lean not unto thine own understanding. In all thy ways acknowledge him, and he shall direct thy paths.",
+    "themes": [
+     "faith",
+     "wisdom"
+    ]
+   },
+   {
+    "ref": "Isaiah 41:10",
+    "book": "Isaiah",
+    "ch": 41,
+    "v": "10",
+    "text": "Fear thou not; for I am with thee: be not dismayed; for I am thy God: I will strengthen thee; yea, I will help thee; yea, I will uphold thee with the right hand of my righteousness.",
+    "themes": [
+     "faith"
+    ]
+   },
+   {
+    "ref": "Joshua 1:9",
+    "book": "Joshua",
+    "ch": 1,
+    "v": "9",
+    "text": "Have not I commanded thee? Be strong and of a good courage; be not afraid, neither be thou dismayed: for the LORD thy God is with thee whithersoever thou goest.",
+    "themes": [
+     "perseverance"
+    ]
+   },
+   {
+    "ref": "Philippians 4:13",
+    "book": "Philippians",
+    "ch": 4,
+    "v": "13",
+    "text": "I can do all things through Christ which strengtheneth me.",
+    "themes": [
+     "perseverance"
+    ]
+   },
+   {
+    "ref": "Galatians 6:9",
+    "book": "Galatians",
+    "ch": 6,
+    "v": "9",
+    "text": "And let us not be weary in well doing: for in due season we shall reap, if we faint not.",
+    "themes": [
+     "perseverance"
+    ]
+   },
+   {
+    "ref": "Isaiah 40:31",
+    "book": "Isaiah",
+    "ch": 40,
+    "v": "31",
+    "text": "But they that wait upon the LORD shall renew their strength; they shall mount up with wings as eagles; they shall run, and not be weary; and they shall walk, and not faint.",
+    "themes": [
+     "patience"
+    ]
+   },
+   {
+    "ref": "Psalm 37:7",
+    "book": "Psalm",
+    "ch": 37,
+    "v": "7",
+    "text": "Rest in the LORD, and wait patiently for him: fret not thyself because of him who prospereth in his way, because of the man who bringeth wicked devices to pass.",
+    "themes": [
+     "patience"
+    ]
+   },
+   {
+    "ref": "Romans 12:12",
+    "book": "Romans",
+    "ch": 12,
+    "v": "12",
+    "text": "Rejoicing in hope; patient in tribulation; continuing instant in prayer.",
+    "themes": [
+     "patience",
+     "hope"
+    ]
+   },
+   {
+    "ref": "Ephesians 4:32",
+    "book": "Ephesians",
+    "ch": 4,
+    "v": "32",
+    "text": "And be ye kind one to another, tenderhearted, forgiving one another, even as God for Christ's sake hath forgiven you.",
+    "themes": [
+     "forgiveness"
+    ]
+   },
+   {
+    "ref": "Colossians 3:13",
+    "book": "Colossians",
+    "ch": 3,
+    "v": "13",
+    "text": "Forbearing one another, and forgiving one another, if any man have a quarrel against any: even as Christ forgave you, so also do ye.",
+    "themes": [
+     "forgiveness"
+    ]
+   },
+   {
+    "ref": "1 John 1:9",
+    "book": "1 John",
+    "ch": 1,
+    "v": "9",
+    "text": "If we confess our sins, he is faithful and just to forgive us our sins, and to cleanse us from all unrighteousness.",
+    "themes": [
+     "forgiveness"
+    ]
+   },
+   {
+    "ref": "Psalm 103:12",
+    "book": "Psalm",
+    "ch": 103,
+    "v": "12",
+    "text": "As far as the east is from the west, so far hath he removed our transgressions from us.",
+    "themes": [
+     "forgiveness"
+    ]
+   },
+   {
+    "ref": "Matthew 6:14",
+    "book": "Matthew",
+    "ch": 6,
+    "v": "14",
+    "text": "For if ye forgive men their trespasses, your heavenly Father will also forgive you:",
+    "themes": [
+     "forgiveness"
+    ]
+   },
+   {
+    "ref": "Romans 15:13",
+    "book": "Romans",
+    "ch": 15,
+    "v": "13",
+    "text": "Now the God of hope fill you with all joy and peace in believing, that ye may abound in hope, through the power of the Holy Ghost.",
+    "themes": [
+     "hope"
+    ]
+   },
+   {
+    "ref": "Jeremiah 29:11",
+    "book": "Jeremiah",
+    "ch": 29,
+    "v": "11",
+    "text": "For I know the thoughts that I think toward you, saith the LORD, thoughts of peace, and not of evil, to give you an expected end.",
+    "themes": [
+     "hope"
+    ]
+   },
+   {
+    "ref": "Lamentations 3:22-23",
+    "book": "Lamentations",
+    "ch": 3,
+    "v": "22-23",
+    "text": "It is of the LORD'S mercies that we are not consumed, because his compassions fail not. They are new every morning: great is thy faithfulness.",
+    "themes": [
+     "hope"
+    ]
+   },
+   {
+    "ref": "Psalm 42:11",
+    "book": "Psalm",
+    "ch": 42,
+    "v": "11",
+    "text": "Why art thou cast down, O my soul? and why art thou disquieted within me? hope thou in God: for I shall yet praise him, who is the health of my countenance, and my God.",
+    "themes": [
+     "hope"
+    ]
+   },
+   {
+    "ref": "Psalm 30:5",
+    "book": "Psalm",
+    "ch": 30,
+    "v": "5",
+    "text": "For his anger endureth but a moment; in his favour is life: weeping may endure for a night, but joy cometh in the morning.",
+    "themes": [
+     "hope"
+    ]
+   },
+   {
+    "ref": "Psalm 121:1-2",
+    "book": "Psalm",
+    "ch": 121,
+    "v": "1-2",
+    "text": "I will lift up mine eyes unto the hills, from whence cometh my help. My help cometh from the LORD, which made heaven and earth.",
+    "themes": [
+     "hope"
+    ]
+   },
+   {
+    "ref": "Matthew 11:28",
+    "book": "Matthew",
+    "ch": 11,
+    "v": "28",
+    "text": "Come unto me, all ye that labour and are heavy laden, and I will give you rest.",
+    "themes": [
+     "hope"
+    ]
+   },
+   {
+    "ref": "Proverbs 4:7",
+    "book": "Proverbs",
+    "ch": 4,
+    "v": "7",
+    "text": "Wisdom is the principal thing; therefore get wisdom: and with all thy getting get understanding.",
+    "themes": [
+     "wisdom"
+    ]
+   },
+   {
+    "ref": "James 1:5",
+    "book": "James",
+    "ch": 1,
+    "v": "5",
+    "text": "If any of you lack wisdom, let him ask of God, that giveth to all men liberally, and upbraideth not; and it shall be given him.",
+    "themes": [
+     "wisdom"
+    ]
+   },
+   {
+    "ref": "Proverbs 9:10",
+    "book": "Proverbs",
+    "ch": 9,
+    "v": "10",
+    "text": "The fear of the LORD is the beginning of wisdom: and the knowledge of the holy is understanding.",
+    "themes": [
+     "wisdom"
+    ]
+   },
+   {
+    "ref": "Proverbs 1:7",
+    "book": "Proverbs",
+    "ch": 1,
+    "v": "7",
+    "text": "The fear of the LORD is the beginning of knowledge: but fools despise wisdom and instruction.",
+    "themes": [
+     "wisdom"
+    ]
+   },
+   {
+    "ref": "Hebrews 12:11",
+    "book": "Hebrews",
+    "ch": 12,
+    "v": "11",
+    "text": "Now no chastening for the present seemeth to be joyous, but grievous: nevertheless afterward it yieldeth the peaceable fruit of righteousness unto them which are exercised thereby.",
+    "themes": [
+     "discipline"
+    ]
+   },
+   {
+    "ref": "2 Timothy 1:7",
+    "book": "2 Timothy",
+    "ch": 1,
+    "v": "7",
+    "text": "For God hath not given us the spirit of fear; but of power, and of love, and of a sound mind.",
+    "themes": [
+     "discipline"
+    ]
+   },
+   {
+    "ref": "Proverbs 21:5",
+    "book": "Proverbs",
+    "ch": 21,
+    "v": "5",
+    "text": "The thoughts of the diligent tend only to plenteousness; but of every one that is hasty only to want.",
+    "themes": [
+     "discipline"
+    ]
+   },
+   {
+    "ref": "Colossians 3:23",
+    "book": "Colossians",
+    "ch": 3,
+    "v": "23",
+    "text": "And whatsoever ye do, do it heartily, as to the Lord, and not unto men;",
+    "themes": [
+     "discipline"
+    ]
+   },
+   {
+    "ref": "1 Corinthians 9:24",
+    "book": "1 Corinthians",
+    "ch": 9,
+    "v": "24",
+    "text": "Know ye not that they which run in a race run all, but one receiveth the prize? So run, that ye may obtain.",
+    "themes": [
+     "discipline"
+    ]
+   },
+   {
+    "ref": "Proverbs 16:3",
+    "book": "Proverbs",
+    "ch": 16,
+    "v": "3",
+    "text": "Commit thy works unto the LORD, and thy thoughts shall be established.",
+    "themes": [
+     "discipline",
+     "faith"
+    ]
+   },
+   {
+    "ref": "James 1:12",
+    "book": "James",
+    "ch": 1,
+    "v": "12",
+    "text": "Blessed is the man that endureth temptation: for when he is tried, he shall receive the crown of life, which the Lord hath promised to them that love him.",
+    "themes": [
+     "perseverance"
+    ]
+   },
+   {
+    "ref": "Romans 5:3-4",
+    "book": "Romans",
+    "ch": 5,
+    "v": "3-4",
+    "text": "And not only so, but we glory in tribulations also: knowing that tribulation worketh patience; And patience, experience; and experience, hope:",
+    "themes": [
+     "perseverance"
+    ]
+   },
+   {
+    "ref": "Hebrews 12:1",
+    "book": "Hebrews",
+    "ch": 12,
+    "v": "1",
+    "text": "Wherefore seeing we also are compassed about with so great a cloud of witnesses, let us lay aside every weight, and the sin which doth so easily beset us, and let us run with patience the race that is set before us,",
+    "themes": [
+     "perseverance"
+    ]
+   },
+   {
+    "ref": "Philippians 3:14",
+    "book": "Philippians",
+    "ch": 3,
+    "v": "14",
+    "text": "I press toward the mark for the prize of the high calling of God in Christ Jesus.",
+    "themes": [
+     "perseverance"
+    ]
+   },
+   {
+    "ref": "2 Timothy 4:7",
+    "book": "2 Timothy",
+    "ch": 4,
+    "v": "7",
+    "text": "I have fought a good fight, I have finished my course, I have kept the faith:",
+    "themes": [
+     "perseverance"
+    ]
+   },
+   {
+    "ref": "Deuteronomy 31:6",
+    "book": "Deuteronomy",
+    "ch": 31,
+    "v": "6",
+    "text": "Be strong and of a good courage, fear not, nor be afraid of them: for the LORD thy God, he it is that doth go with thee; he will not fail thee, nor forsake thee.",
+    "themes": [
+     "perseverance"
+    ]
+   },
+   {
+    "ref": "1 Corinthians 15:58",
+    "book": "1 Corinthians",
+    "ch": 15,
+    "v": "58",
+    "text": "Therefore, my beloved brethren, be ye stedfast, unmoveable, always abounding in the work of the Lord, forasmuch as ye know that your labour is not in vain in the Lord.",
+    "themes": [
+     "perseverance"
+    ]
+   },
+   {
+    "ref": "Hebrews 10:36",
+    "book": "Hebrews",
+    "ch": 10,
+    "v": "36",
+    "text": "For ye have need of patience, that, after ye have done the will of God, ye might receive the promise.",
+    "themes": [
+     "patience"
+    ]
+   },
+   {
+    "ref": "Romans 8:28",
+    "book": "Romans",
+    "ch": 8,
+    "v": "28",
+    "text": "And we know that all things work together for good to them that love God, to them who are the called according to his purpose.",
+    "themes": [
+     "faith"
+    ]
+   },
+   {
+    "ref": "Psalm 23:1",
+    "book": "Psalm",
+    "ch": 23,
+    "v": "1",
+    "text": "The LORD is my shepherd; I shall not want.",
+    "themes": [
+     "faith"
+    ]
+   },
+   {
+    "ref": "Psalm 46:1",
+    "book": "Psalm",
+    "ch": 46,
+    "v": "1",
+    "text": "God is our refuge and strength, a very present help in trouble.",
+    "themes": [
+     "faith"
+    ]
+   },
+   {
+    "ref": "Matthew 6:33",
+    "book": "Matthew",
+    "ch": 6,
+    "v": "33",
+    "text": "But seek ye first the kingdom of God, and his righteousness; and all these things shall be added unto you.",
+    "themes": [
+     "faith"
+    ]
+   },
+   {
+    "ref": "Isaiah 26:3",
+    "book": "Isaiah",
+    "ch": 26,
+    "v": "3",
+    "text": "Thou wilt keep him in perfect peace, whose mind is stayed on thee: because he trusteth in thee.",
+    "themes": [
+     "faith"
+    ]
+   },
+   {
+    "ref": "Psalm 27:1",
+    "book": "Psalm",
+    "ch": 27,
+    "v": "1",
+    "text": "The LORD is my light and my salvation; whom shall I fear? the LORD is the strength of my life; of whom shall I be afraid?",
+    "themes": [
+     "faith"
+    ]
+   },
+   {
+    "ref": "Psalm 37:5",
+    "book": "Psalm",
+    "ch": 37,
+    "v": "5",
+    "text": "Commit thy way unto the LORD; trust also in him; and he shall bring it to pass.",
+    "themes": [
+     "faith"
+    ]
+   }
+  ]
+ },
+ "muslim": {
+  "translation": "The Meaning of the Glorious Koran",
+  "translator": "Marmaduke Pickthall (1930)",
+  "short": "Pickthall",
+  "license": "Public domain",
+  "source": "Not installed yet. Run the verified build (see SCRIPTURE-SETUP.txt)",
+  "origin": "not-installed",
+  "items": []
+ }
+}

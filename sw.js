@@ -171,9 +171,18 @@ var META="nostos-meta",KEY="recent";
 function recent(){return caches.open(META).then(function(c){return c.match(KEY)}).then(function(r){return r?r.json():[]}).catch(function(){return []})}
 function saveRecent(a){return caches.open(META).then(function(c){return c.put(KEY,new Response(JSON.stringify(a)))}).catch(function(){})}
 function pick(){return recent().then(function(rc){var keep=Math.floor(AFFIRMATIONS.length*0.6);rc=rc.slice(-keep);var pool=[];for(var i=0;i<AFFIRMATIONS.length;i++){if(rc.indexOf(i)<0)pool.push(i)}var n=pool[Math.floor(Math.random()*pool.length)];rc.push(n);return saveRecent(rc).then(function(){return AFFIRMATIONS[n]})})}
-function showDaily(){return pick().then(function(body){return self.registration.showNotification("DAILY REMINDER",{body:body,icon:"icon-192.png",badge:"icon-monochrome-512.png",tag:"nostos-daily",data:{url:"./"}})})}
+function metaGet(k){return caches.open(META).then(function(c){return c.match(k)}).then(function(r){return r?r.json():null}).catch(function(){return null})}
+function metaPut(k,v){return caches.open(META).then(function(c){return c.put(k,new Response(JSON.stringify(v)))}).catch(function(){})}
+function scrData(){return fetch("scripture.json",{cache:"no-cache"}).then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(j){return metaPut("scripture-data",j).then(function(){return j})}).catch(function(){return metaGet("scripture-data")})}
+function localDate(){var d=new Date();return d.getFullYear()+"-"+("0"+(d.getMonth()+1)).slice(-2)+"-"+("0"+d.getDate()).slice(-2)}
+function gcd(a,b){return b?gcd(b,a%b):a}
+function scrValid(it){return !!it&&typeof it.text=="string"&&it.text.length>7&&typeof it.ref=="string"&&it.ref.length>2}
+function scrPick(items,rel,date){var n=items.length;if(!n)return null;var DN=Math.floor(Date.parse(date+"T12:00:00Z")/864e5),P=[7,11,13,17,19,23,29,31,37,41],st=7;for(var i=0;i<P.length;i++){if(gcd(P[i],n)===1){st=P[i];break}}var off=rel=="m"?5:0;return items[(((DN*st+off)%n)+n)%n]}
+function scrNote(){return metaGet("scripture-pref").then(function(p){var r=p&&p.r;if(r!="c"&&r!="m")return null;return scrData().then(function(j){var b=j&&(r=="c"?j.christian:j.muslim),items=b&&b.items?b.items.filter(scrValid):[],d=localDate(),it=scrPick(items,r,d);if(!it)return null;var tr=b.short||b.translation||"";return {date:d,body:it.text+"\n\u2014 "+it.ref+(tr?" ("+tr+")":"")}})}).catch(function(){return null})}
+function showDaily(){return scrNote().then(function(sn){if(sn){return metaGet("scripture-last").then(function(l){if(l&&l.d===sn.date)return;return metaPut("scripture-last",{d:sn.date}).then(function(){return self.registration.showNotification("DAILY SCRIPTURE",{body:sn.body,icon:"icon-192.png",badge:"icon-monochrome-512.png",tag:"nostos-daily",data:{url:"./?scripture=1"}})})})}
+ return pick().then(function(body){return self.registration.showNotification("DAILY REMINDER",{body:body,icon:"icon-192.png",badge:"icon-monochrome-512.png",tag:"nostos-daily",data:{url:"./"}})})})}
 self.addEventListener("install",function(){self.skipWaiting()});
 self.addEventListener("activate",function(e){e.waitUntil(self.clients.claim())});
 self.addEventListener("push",function(e){e.waitUntil(showDaily())});
 self.addEventListener("message",function(e){if(e.data&&e.data.t==="daily")e.waitUntil(showDaily())});
-self.addEventListener("notificationclick",function(e){e.notification.close();var url=(e.notification.data&&e.notification.data.url)||"./";e.waitUntil(self.clients.matchAll({type:"window",includeUncontrolled:true}).then(function(list){for(var i=0;i<list.length;i++){if("focus" in list[i])return list[i].focus()}return self.clients.openWindow(url)}))});
+self.addEventListener("notificationclick",function(e){e.notification.close();var url=(e.notification.data&&e.notification.data.url)||"./";e.waitUntil(self.clients.matchAll({type:"window",includeUncontrolled:true}).then(function(list){for(var i=0;i<list.length;i++){if(/scripture=1/.test(url)&&list[i].postMessage)list[i].postMessage({t:"scripture"});if("focus" in list[i])return list[i].focus()}return self.clients.openWindow(url)}))});
