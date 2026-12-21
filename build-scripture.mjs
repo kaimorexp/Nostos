@@ -22,8 +22,17 @@ export async function fetchBible(ref,f=fetch){
 export async function fetchQuran(ref,f=fetch,delay=0){
   const p=parseQuranRef(ref);let text="",name="",num=p.s;
   for(let a=p.a1;a<=p.a2;a++){
-    const r=await f("https://api.alquran.cloud/v1/ayah/"+p.s+":"+a+"/en.pickthall");
-    if(!r.ok)throw new Error("alquran.cloud HTTP "+r.status+" for "+p.s+":"+a);
+    const url="https://api.alquran.cloud/v1/ayah/"+p.s+":"+a+"/en.pickthall";
+    let r;
+    for(let attempt=0;attempt<6;attempt++){
+      r=await f(url);
+      if(r.ok)break;
+      if(r.status!==429&&r.status<500)throw new Error("alquran.cloud HTTP "+r.status+" for "+p.s+":"+a);
+      if(attempt===5)throw new Error("alquran.cloud HTTP "+r.status+" for "+p.s+":"+a+" after retries");
+      const retryAfter=Number(r.headers?.get?.("retry-after"));
+      const wait=Number.isFinite(retryAfter)&&retryAfter>0?Math.min(retryAfter*1000,30000):Math.min(1000*(2**attempt),16000);
+      await sleep(wait);
+    }
     const j=await r.json();if(!(j&&j.code===200&&j.data&&j.data.text))throw new Error("bad response for "+p.s+":"+a);
     text+=(text?" ":"")+clean(j.data.text);name=(j.data.surah&&(j.data.surah.englishName||j.data.surah.name))||name;num=(j.data.surah&&j.data.surah.number)||num;
     if(delay)await sleep(delay);
@@ -47,7 +56,7 @@ export async function build({refs,fetchImpl=fetch,delay=2300,maxLen=380}){
 export async function verify(data,{fetchImpl=fetch,delay=2300}={}){
   const bad=[];
   for(const it of data.christian.items){const b=await fetchBible(it.ref,fetchImpl);if(norm(b.text)!==norm(it.text))bad.push({ref:it.ref,stored:it.text,source:b.text});if(delay)await sleep(delay)}
-  for(const it of data.muslim.items){const m=it.ref.match(/(\d+):(\d+(?:-\d+)?)$/);const b=await fetchQuran(m[1]+":"+m[2],fetchImpl,0);if(norm(b.text)!==norm(it.text))bad.push({ref:it.ref,stored:it.text,source:b.text})}
+  for(const it of data.muslim.items){const m=it.ref.match(/(\d+):(\d+(?:-\d+)?)$/);const b=await fetchQuran(m[1]+":"+m[2],fetchImpl,Math.min(delay,500));if(norm(b.text)!==norm(it.text))bad.push({ref:it.ref,stored:it.text,source:b.text})}
   return bad;
 }
 async function main(){
