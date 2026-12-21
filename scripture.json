@@ -1,12 +1,12 @@
 {
  "version": 1,
- "generated": "seed",
+ "generated": "2026-12-21",
  "christian": {
   "translation": "King James Version (KJV)",
   "short": "KJV",
   "license": "Public domain",
-  "source": "Starter set. Replaced by the verified build (see SCRIPTURE-SETUP.txt)",
-  "origin": "seed-unverified",
+  "source": "bible-api.com (KJV)",
+  "origin": "verified-build",
   "items": [
    {
     "ref": "John 3:16",
@@ -90,8 +90,8 @@
     ]
    },
    {
-    "ref": "Psalm 37:7",
-    "book": "Psalm",
+    "ref": "Psalms 37:7",
+    "book": "Psalms",
     "ch": 37,
     "v": "7",
     "text": "Rest in the LORD, and wait patiently for him: fret not thyself because of him who prospereth in his way, because of the man who bringeth wicked devices to pass.",
@@ -104,7 +104,7 @@
     "book": "Romans",
     "ch": 12,
     "v": "12",
-    "text": "Rejoicing in hope; patient in tribulation; continuing instant in prayer.",
+    "text": "Rejoicing in hope; patient in tribulation; continuing instant in prayer;",
     "themes": [
      "patience",
      "hope"
@@ -115,7 +115,7 @@
     "book": "Ephesians",
     "ch": 4,
     "v": "32",
-    "text": "And be ye kind one to another, tenderhearted, forgiving one another, even as God for Christ's sake hath forgiven you.",
+    "text": "And be ye kind one to another, tenderhearted, forgiving one another, even as God for Christ’s sake hath forgiven you.",
     "themes": [
      "forgiveness"
     ]
@@ -141,8 +141,8 @@
     ]
    },
    {
-    "ref": "Psalm 103:12",
-    "book": "Psalm",
+    "ref": "Psalms 103:12",
+    "book": "Psalms",
     "ch": 103,
     "v": "12",
     "text": "As far as the east is from the west, so far hath he removed our transgressions from us.",
@@ -156,6 +156,36 @@
     "ch": 6,
     "v": "14",
     "text": "For if ye forgive men their trespasses, your heavenly Father will also forgive you:",
+    "themes": [
+     "forgiveness"
+    ]
+   },
+   {
+    "ref": "Luke 6:37",
+    "book": "Luke",
+    "ch": 6,
+    "v": "37",
+    "text": "Judge not, and ye shall not be judged: condemn not, and ye shall not be condemned: forgive, and ye shall be forgiven:",
+    "themes": [
+     "forgiveness"
+    ]
+   },
+   {
+    "ref": "Isaiah 1:18",
+    "book": "Isaiah",
+    "ch": 1,
+    "v": "18",
+    "text": "Come now, and let us reason together, saith the LORD: though your sins be as scarlet, they shall be as white as snow; though they be red like crimson, they shall be as wool.",
+    "themes": [
+     "forgiveness"
+    ]
+   },
+   {
+    "ref": "Micah 7:19",
+    "book": "Micah",
+    "ch": 7,
+    "v": "19",
+    "text": "He will turn again, he will have compassion upon us; he will subdue our iniquities; and thou wilt cast all their sins into the depths of the sea.",
     "themes": [
      "forgiveness"
     ]
@@ -185,14 +215,14 @@
     "book": "Lamentations",
     "ch": 3,
     "v": "22-23",
-    "text": "It is of the LORD'S mercies that we are not consumed, because his compassions fail not. They are new every morning: great is thy faithfulness.",
+    "text": "It is of the LORD’S mercies that we are not consumed, because his compassions fail not. They are new every morning: great is thy faithfulness.",
     "themes": [
      "hope"
     ]
    },
    {
-    "ref": "Psalm 42:11",
-    "book": "Psalm",
+    "ref": "Psalms 42:11",
+    "book": "Psalms",
     "ch": 42,
     "v": "11",
     "text": "Why art thou cast down, O my soul? and why art thou disquieted within me? hope thou in God: for I shall yet praise him, who is the health of my countenance, and my God.",
@@ -201,8 +231,8 @@
     ]
    },
    {
-    "ref": "Psalm 30:5",
-    "book": "Psalm",
+    "ref": "Psalms 30:5",
+    "book": "Psalms",
     "ch": 30,
     "v": "5",
     "text": "For his anger endureth but a moment; in his favour is life: weeping may endure for a night, but joy cometh in the morning.",
@@ -211,8 +241,8 @@
     ]
    },
    {
-    "ref": "Psalm 121:1-2",
-    "book": "Psalm",
+    "ref": "Psalms 121:1-2",
+    "book": "Psalms",
     "ch": 121,
     "v": "1-2",
     "text": "I will lift up mine eyes unto the hills, from whence cometh my help. My help cometh from the LORD, which made heaven and earth.",
@@ -226,6 +256,26 @@
     "ch": 11,
     "v": "28",
     "text": "Come unto me, all ye that labour and are heavy laden, and I will give you rest.",
+    "themes": [
+     "hope"
+    ]
+   },
+   {
+    "ref": "Hebrews 6:19",
+    "book": "Hebrews",
+    "ch": 6,
+    "v": "19",
+    "text": "Which hope we have as an anchor of the soul, both sure and stedfast, and which entereth into that within the veil;",
+    "themes": [
+     "hope"
+    ]
+   },
+   {
+    "ref": "Psalms 31:24",
+    "book": "Psalms",
+    "ch": 31,
+    "v": "24",
+    "text": "Be of good courage, and he shall strengthen your heart, all ye that hope in the LORD.",
     "themes": [
      "hope"
     ]
@@ -266,6 +316,26 @@
     "ch": 1,
     "v": "7",
     "text": "The fear of the LORD is the beginning of knowledge: but fools despise wisdom and instruction.",
+    "themes": [
+     "wisdom"
+    ]
+   },
+   {
+    "ref": "Proverbs 2:6",
+    "book": "Proverbs",
+    "ch": 2,
+    "v": "6",
+    "text": "For the LORD giveth wisdom: out of his mouth cometh knowledge and understanding.",
+    "themes": [
+     "wisdom"
+    ]
+   },
+   {
+    "ref": "Proverbs 19:20",
+    "book": "Proverbs",
+    "ch": 19,
+    "v": "20",
+    "text": "Hear counsel, and receive instruction, that thou mayest be wise in thy latter end.",
     "themes": [
      "wisdom"
     ]
@@ -316,6 +386,26 @@
     "ch": 9,
     "v": "24",
     "text": "Know ye not that they which run in a race run all, but one receiveth the prize? So run, that ye may obtain.",
+    "themes": [
+     "discipline"
+    ]
+   },
+   {
+    "ref": "Proverbs 12:1",
+    "book": "Proverbs",
+    "ch": 12,
+    "v": "1",
+    "text": "Whoso loveth instruction loveth knowledge: but he that hateth reproof is brutish.",
+    "themes": [
+     "discipline"
+    ]
+   },
+   {
+    "ref": "Proverbs 13:4",
+    "book": "Proverbs",
+    "ch": 13,
+    "v": "4",
+    "text": "The soul of the sluggard desireth, and hath nothing: but the soul of the diligent shall be made fat.",
     "themes": [
      "discipline"
     ]
@@ -396,7 +486,27 @@
     "book": "1 Corinthians",
     "ch": 15,
     "v": "58",
-    "text": "Therefore, my beloved brethren, be ye stedfast, unmoveable, always abounding in the work of the Lord, forasmuch as ye know that your labour is not in vain in the Lord.",
+    "text": "Therefore, my beloved brethren, be ye stedfast, unmovable, always abounding in the work of the Lord, forasmuch as ye know that your labour is not in vain in the Lord.",
+    "themes": [
+     "perseverance"
+    ]
+   },
+   {
+    "ref": "Romans 8:37",
+    "book": "Romans",
+    "ch": 8,
+    "v": "37",
+    "text": "Nay, in all these things we are more than conquerors through him that loved us.",
+    "themes": [
+     "perseverance"
+    ]
+   },
+   {
+    "ref": "James 1:2-4",
+    "book": "James",
+    "ch": 1,
+    "v": "2-4",
+    "text": "My brethren, count it all joy when ye fall into divers temptations; Knowing this, that the trying of your faith worketh patience. But let patience have her perfect work, that ye may be perfect and entire, wanting nothing.",
     "themes": [
      "perseverance"
     ]
@@ -412,6 +522,48 @@
     ]
    },
    {
+    "ref": "Psalms 40:1",
+    "book": "Psalms",
+    "ch": 40,
+    "v": "1",
+    "text": "I waited patiently for the LORD; and he inclined unto me, and heard my cry.",
+    "themes": [
+     "patience"
+    ]
+   },
+   {
+    "ref": "Romans 8:25",
+    "book": "Romans",
+    "ch": 8,
+    "v": "25",
+    "text": "But if we hope for that we see not, then do we with patience wait for it.",
+    "themes": [
+     "patience"
+    ]
+   },
+   {
+    "ref": "Psalms 130:5",
+    "book": "Psalms",
+    "ch": 130,
+    "v": "5",
+    "text": "I wait for the LORD, my soul doth wait, and in his word do I hope.",
+    "themes": [
+     "patience",
+     "hope"
+    ]
+   },
+   {
+    "ref": "Psalms 126:5",
+    "book": "Psalms",
+    "ch": 126,
+    "v": "5",
+    "text": "They that sow in tears shall reap in joy.",
+    "themes": [
+     "perseverance",
+     "hope"
+    ]
+   },
+   {
     "ref": "Romans 8:28",
     "book": "Romans",
     "ch": 8,
@@ -422,8 +574,8 @@
     ]
    },
    {
-    "ref": "Psalm 23:1",
-    "book": "Psalm",
+    "ref": "Psalms 23:1",
+    "book": "Psalms",
     "ch": 23,
     "v": "1",
     "text": "The LORD is my shepherd; I shall not want.",
@@ -432,8 +584,8 @@
     ]
    },
    {
-    "ref": "Psalm 46:1",
-    "book": "Psalm",
+    "ref": "Psalms 46:1",
+    "book": "Psalms",
     "ch": 46,
     "v": "1",
     "text": "God is our refuge and strength, a very present help in trouble.",
@@ -462,8 +614,8 @@
     ]
    },
    {
-    "ref": "Psalm 27:1",
-    "book": "Psalm",
+    "ref": "Psalms 27:1",
+    "book": "Psalms",
     "ch": 27,
     "v": "1",
     "text": "The LORD is my light and my salvation; whom shall I fear? the LORD is the strength of my life; of whom shall I be afraid?",
@@ -472,11 +624,112 @@
     ]
    },
    {
-    "ref": "Psalm 37:5",
-    "book": "Psalm",
+    "ref": "Psalms 37:5",
+    "book": "Psalms",
     "ch": 37,
     "v": "5",
     "text": "Commit thy way unto the LORD; trust also in him; and he shall bring it to pass.",
+    "themes": [
+     "faith"
+    ]
+   },
+   {
+    "ref": "Psalms 56:3",
+    "book": "Psalms",
+    "ch": 56,
+    "v": "3",
+    "text": "What time I am afraid, I will trust in thee.",
+    "themes": [
+     "faith"
+    ]
+   },
+   {
+    "ref": "2 Corinthians 5:7",
+    "book": "2 Corinthians",
+    "ch": 5,
+    "v": "7",
+    "text": "(For we walk by faith, not by sight:)",
+    "themes": [
+     "faith"
+    ]
+   },
+   {
+    "ref": "Mark 11:24",
+    "book": "Mark",
+    "ch": 11,
+    "v": "24",
+    "text": "Therefore I say unto you, What things soever ye desire, when ye pray, believe that ye receive them, and ye shall havethem.",
+    "themes": [
+     "faith"
+    ]
+   },
+   {
+    "ref": "1 Peter 5:7",
+    "book": "1 Peter",
+    "ch": 5,
+    "v": "7",
+    "text": "Casting all your care upon him; for he careth for you.",
+    "themes": [
+     "faith"
+    ]
+   },
+   {
+    "ref": "Psalms 55:22",
+    "book": "Psalms",
+    "ch": 55,
+    "v": "22",
+    "text": "Cast thy burden upon the LORD, and he shall sustain thee: he shall never suffer the righteous to be moved.",
+    "themes": [
+     "faith"
+    ]
+   },
+   {
+    "ref": "Philippians 4:6-7",
+    "book": "Philippians",
+    "ch": 4,
+    "v": "6-7",
+    "text": "Be careful for nothing; but in every thing by prayer and supplication with thanksgiving let your requests be made known unto God. And the peace of God, which passeth all understanding, shall keep your hearts and minds through Christ Jesus.",
+    "themes": [
+     "faith",
+     "hope"
+    ]
+   },
+   {
+    "ref": "Psalms 34:18",
+    "book": "Psalms",
+    "ch": 34,
+    "v": "18",
+    "text": "The LORD is nigh unto them that are of a broken heart; and saveth such as be of a contrite spirit.",
+    "themes": [
+     "hope"
+    ]
+   },
+   {
+    "ref": "Psalms 119:105",
+    "book": "Psalms",
+    "ch": 119,
+    "v": "105",
+    "text": "Thy word is a lamp unto my feet, and a light unto my path.",
+    "themes": [
+     "wisdom"
+    ]
+   },
+   {
+    "ref": "Romans 12:21",
+    "book": "Romans",
+    "ch": 12,
+    "v": "21",
+    "text": "Be not overcome of evil, but overcome evil with good.",
+    "themes": [
+     "perseverance"
+    ]
+   },
+   {
+    "ref": "Hebrews 10:23",
+    "book": "Hebrews",
+    "ch": 10,
+    "v": "23",
+    "text": "Let us hold fast the profession of our faith without wavering; (for he is faithful that promised;)",
     "themes": [
      "faith"
     ]
@@ -488,8 +741,623 @@
   "translator": "Marmaduke Pickthall (1930)",
   "short": "Pickthall",
   "license": "Public domain",
-  "source": "Not installed yet. Run the verified build (see SCRIPTURE-SETUP.txt)",
-  "origin": "not-installed",
-  "items": []
+  "source": "api.alquran.cloud, edition en.pickthall",
+  "origin": "verified-build",
+  "items": [
+   {
+    "ref": "Al-Baqara 2:153",
+    "surah": "Al-Baqara",
+    "surahNo": 2,
+    "ayah": "153",
+    "text": "O ye who believe! Seek help in steadfastness and prayer. Lo! Allah is with the steadfast.",
+    "themes": [
+     "patience",
+     "perseverance"
+    ]
+   },
+   {
+    "ref": "Aal-i-Imraan 3:200",
+    "surah": "Aal-i-Imraan",
+    "surahNo": 3,
+    "ayah": "200",
+    "text": "O ye who believe! Endure, outdo all others in endurance, be ready, and observe your duty to Allah, in order that ye may succeed.",
+    "themes": [
+     "patience",
+     "perseverance"
+    ]
+   },
+   {
+    "ref": "Az-Zumar 39:10",
+    "surah": "Az-Zumar",
+    "surahNo": 39,
+    "ayah": "10",
+    "text": "Say: O My bondmen who believe! Observe your duty to your Lord. For those who do good in this world there is good, and Allah's earth is spacious. Verily the steadfast will be paid their wages without stint.",
+    "themes": [
+     "patience"
+    ]
+   },
+   {
+    "ref": "Al-Anfaal 8:46",
+    "surah": "Al-Anfaal",
+    "surahNo": 8,
+    "ayah": "46",
+    "text": "And obey Allah and His messenger, and dispute not one with another lest ye falter and your strength depart from you; but be steadfast! Lo! Allah is with the steadfast.",
+    "themes": [
+     "patience",
+     "perseverance"
+    ]
+   },
+   {
+    "ref": "Hud 11:115",
+    "surah": "Hud",
+    "surahNo": 11,
+    "ayah": "115",
+    "text": "And have patience, (O Muhammad), for lo! Allah loseth not the wages of the good.",
+    "themes": [
+     "patience"
+    ]
+   },
+   {
+    "ref": "An-Nahl 16:127",
+    "surah": "An-Nahl",
+    "surahNo": 16,
+    "ayah": "127",
+    "text": "Endure thou patiently (O Muhammad). Thine endurance is only by (the help of) Allah. Grieve not for them, and be not in distress because of that which they devise.",
+    "themes": [
+     "patience"
+    ]
+   },
+   {
+    "ref": "Ash-Sharh 94:5-6",
+    "surah": "Ash-Sharh",
+    "surahNo": 94,
+    "ayah": "5-6",
+    "text": "But lo! with hardship goeth ease, Lo! with hardship goeth ease;",
+    "themes": [
+     "patience",
+     "hope"
+    ]
+   },
+   {
+    "ref": "Al-Asr 103:1-3",
+    "surah": "Al-Asr",
+    "surahNo": 103,
+    "ayah": "1-3",
+    "text": "By the declining day, Lo! man is a state of loss, Save those who believe and do good works, and exhort one another to truth and exhort one another to endurance.",
+    "themes": [
+     "patience",
+     "faith"
+    ]
+   },
+   {
+    "ref": "Taa-Haa 20:132",
+    "surah": "Taa-Haa",
+    "surahNo": 20,
+    "ayah": "132",
+    "text": "And enjoin upon thy people worship, and be constant therein. We ask not of thee a provision: We provided for thee. And the sequel is for righteousness.",
+    "themes": [
+     "patience",
+     "discipline"
+    ]
+   },
+   {
+    "ref": "Al-Ma'aarij 70:5",
+    "surah": "Al-Ma'aarij",
+    "surahNo": 70,
+    "ayah": "5",
+    "text": "But be patient (O Muhammad) with a patience fair to see.",
+    "themes": [
+     "patience"
+    ]
+   },
+   {
+    "ref": "Al-Baqara 2:155",
+    "surah": "Al-Baqara",
+    "surahNo": 2,
+    "ayah": "155",
+    "text": "And surely We shall try you with something of fear and hunger, and loss of wealth and lives and crops; but give glad tidings to the steadfast,",
+    "themes": [
+     "patience"
+    ]
+   },
+   {
+    "ref": "Luqman 31:17",
+    "surah": "Luqman",
+    "surahNo": 31,
+    "ayah": "17",
+    "text": "O my dear son! Establish worship and enjoin kindness and forbid iniquity, and persevere whatever may befall thee. Lo! that is of the steadfast heart of things.",
+    "themes": [
+     "patience",
+     "discipline"
+    ]
+   },
+   {
+    "ref": "Ash-Shura 42:43",
+    "surah": "Ash-Shura",
+    "surahNo": 42,
+    "ayah": "43",
+    "text": "And verily whoso is patient and forgiveth - lo! that, verily, is (of) the steadfast heart of things.",
+    "themes": [
+     "patience",
+     "forgiveness"
+    ]
+   },
+   {
+    "ref": "Ibrahim 14:7",
+    "surah": "Ibrahim",
+    "surahNo": 14,
+    "ayah": "7",
+    "text": "And when your Lord proclaimed: If ye give thanks, I will give you more; but if ye are thankless, lo! My punishment is dire.",
+    "themes": [
+     "gratitude"
+    ]
+   },
+   {
+    "ref": "Al-Baqara 2:152",
+    "surah": "Al-Baqara",
+    "surahNo": 2,
+    "ayah": "152",
+    "text": "Therefore remember Me, I will remember you. Give thanks to Me, and reject not Me.",
+    "themes": [
+     "gratitude"
+    ]
+   },
+   {
+    "ref": "An-Nahl 16:18",
+    "surah": "An-Nahl",
+    "surahNo": 16,
+    "ayah": "18",
+    "text": "And if ye would count the favour of Allah ye cannot reckon it. Lo! Allah is indeed Forgiving, Merciful.",
+    "themes": [
+     "gratitude",
+     "mercy"
+    ]
+   },
+   {
+    "ref": "Luqman 31:12",
+    "surah": "Luqman",
+    "surahNo": 31,
+    "ayah": "12",
+    "text": "And verily We gave Luqman wisdom, saying: Give thanks unto Allah; and whosoever giveth thanks, he giveth thanks for (the good of) his soul. And whosoever refuseth - Lo! Allah is Absolute, Owner of Praise.",
+    "themes": [
+     "gratitude",
+     "wisdom"
+    ]
+   },
+   {
+    "ref": "Ad-Dhuhaa 93:11",
+    "surah": "Ad-Dhuhaa",
+    "surahNo": 93,
+    "ayah": "11",
+    "text": "Therefor of the bounty of thy Lord be thy discourse.",
+    "themes": [
+     "gratitude"
+    ]
+   },
+   {
+    "ref": "Ar-Rahmaan 55:13",
+    "surah": "Ar-Rahmaan",
+    "surahNo": 55,
+    "ayah": "13",
+    "text": "Which is it, of the favours of your Lord, that ye deny?",
+    "themes": [
+     "gratitude"
+    ]
+   },
+   {
+    "ref": "Al-Baqara 2:172",
+    "surah": "Al-Baqara",
+    "surahNo": 2,
+    "ayah": "172",
+    "text": "O ye who believe! Eat of the good things wherewith We have provided you, and render thanks to Allah if it is (indeed) He Whom ye worship.",
+    "themes": [
+     "gratitude"
+    ]
+   },
+   {
+    "ref": "Az-Zumar 39:53",
+    "surah": "Az-Zumar",
+    "surahNo": 39,
+    "ayah": "53",
+    "text": "Say: O My slaves who have been prodigal to their own hurt! Despair not of the mercy of Allah, Who forgiveth all sins. Lo! He is the Forgiving, the Merciful.",
+    "themes": [
+     "mercy",
+     "forgiveness",
+     "hope"
+    ]
+   },
+   {
+    "ref": "Al-A'raaf 7:156",
+    "surah": "Al-A'raaf",
+    "surahNo": 7,
+    "ayah": "156",
+    "text": "And ordain for us in this world that which is good, and in the Hereafter (that which is good), Lo! We have turned unto Thee. He said: I smite with My punishment whom I will, and My mercy embraceth all things, therefore I shall ordain it for those who ward off (evil) and pay the poor-due, and those who believe Our revelations;",
+    "themes": [
+     "mercy"
+    ]
+   },
+   {
+    "ref": "Al-Anbiyaa 21:107",
+    "surah": "Al-Anbiyaa",
+    "surahNo": 21,
+    "ayah": "107",
+    "text": "We sent thee not save as a mercy for the peoples.",
+    "themes": [
+     "mercy"
+    ]
+   },
+   {
+    "ref": "Al-Hijr 15:56",
+    "surah": "Al-Hijr",
+    "surahNo": 15,
+    "ayah": "56",
+    "text": "He said: And who despaireth of the mercy of his Lord save those who are astray?",
+    "themes": [
+     "mercy",
+     "hope"
+    ]
+   },
+   {
+    "ref": "Yusuf 12:87",
+    "surah": "Yusuf",
+    "surahNo": 12,
+    "ayah": "87",
+    "text": "Go, O my sons, and ascertain concerning Joseph and his brother, and despair not of the Spirit of Allah. Lo! none despaireth of the Spirit of Allah save disbelieving folk.",
+    "themes": [
+     "hope",
+     "faith"
+    ]
+   },
+   {
+    "ref": "Al-Baqara 2:218",
+    "surah": "Al-Baqara",
+    "surahNo": 2,
+    "ayah": "218",
+    "text": "Lo! those who believe, and those who emigrate (to escape the persecution) and strive in the way of Allah, these have hope of Allah's mercy. Allah is Forgiving, Merciful.",
+    "themes": [
+     "hope",
+     "perseverance"
+    ]
+   },
+   {
+    "ref": "Al-Israa 17:24",
+    "surah": "Al-Israa",
+    "surahNo": 17,
+    "ayah": "24",
+    "text": "And lower unto them the wing of submission through mercy, and say: My Lord! Have mercy on them both as they did care for me when I was little.",
+    "themes": [
+     "mercy"
+    ]
+   },
+   {
+    "ref": "Aal-i-Imraan 3:159",
+    "surah": "Aal-i-Imraan",
+    "surahNo": 3,
+    "ayah": "159",
+    "text": "It was by the mercy of Allah that thou wast lenient with them (O Muhammad), for if thou hadst been stern and fierce of heart they would have dispersed from round about thee. So pardon them and ask forgiveness for them and consult with them upon the conduct of affairs. And when thou art resolved, then put thy trust in Allah. Lo! Allah loveth those who put their trust (in Him).",
+    "themes": [
+     "mercy",
+     "trust"
+    ]
+   },
+   {
+    "ref": "Ar-Ra'd 13:28",
+    "surah": "Ar-Ra'd",
+    "surahNo": 13,
+    "ayah": "28",
+    "text": "Who have believed and whose hearts have rest in the remembrance of Allah. Verily in the remembrance of Allah do hearts find rest!",
+    "themes": [
+     "faith",
+     "trust"
+    ]
+   },
+   {
+    "ref": "At-Tawba 9:51",
+    "surah": "At-Tawba",
+    "surahNo": 9,
+    "ayah": "51",
+    "text": "Say: Naught befalleth us save that which Allah hath decreed for us. He is our Protecting Friend. In Allah let believers put their trust!",
+    "themes": [
+     "faith",
+     "trust"
+    ]
+   },
+   {
+    "ref": "Aal-i-Imraan 3:173",
+    "surah": "Aal-i-Imraan",
+    "surahNo": 3,
+    "ayah": "173",
+    "text": "Those unto whom men said: Lo! the people have gathered against you, therefor fear them. (The threat of danger) but increased the faith of them and they cried: Allah is Sufficient for us! Most Excellent is He in Whom we trust!",
+    "themes": [
+     "faith",
+     "trust"
+    ]
+   },
+   {
+    "ref": "Al-Hujuraat 49:15",
+    "surah": "Al-Hujuraat",
+    "surahNo": 49,
+    "ayah": "15",
+    "text": "The (true) believers are those only who believe in Allah and His messenger and afterward doubt not, but strive with their wealth and their lives for the cause of Allah. Such are the sincere.",
+    "themes": [
+     "faith"
+    ]
+   },
+   {
+    "ref": "Al-Fath 48:4",
+    "surah": "Al-Fath",
+    "surahNo": 48,
+    "ayah": "4",
+    "text": "He it is Who sent down peace of reassurance into the hearts of the believers that they might add faith unto their faith. Allah's are the hosts of the heavens and the earth, and Allah is ever Knower, Wise -",
+    "themes": [
+     "faith"
+    ]
+   },
+   {
+    "ref": "Al-Muminoon 23:1-2",
+    "surah": "Al-Muminoon",
+    "surahNo": 23,
+    "ayah": "1-2",
+    "text": "Successful indeed are the believers Who are humble in their prayers,",
+    "themes": [
+     "faith",
+     "discipline"
+    ]
+   },
+   {
+    "ref": "Al-Anfaal 8:2",
+    "surah": "Al-Anfaal",
+    "surahNo": 8,
+    "ayah": "2",
+    "text": "They only are the (true) believers whose hearts feel fear when Allah is mentioned, and when His revelations are recited unto them they increase their faith, and who trust in their Lord;",
+    "themes": [
+     "faith",
+     "trust"
+    ]
+   },
+   {
+    "ref": "Ash-Shura 42:40",
+    "surah": "Ash-Shura",
+    "surahNo": 42,
+    "ayah": "40",
+    "text": "The guerdon of an ill-deed is an ill the like thereof. But whosoever pardoneth and amendeth, his wage is the affair of Allah. Lo! He loveth not wrong-doers.",
+    "themes": [
+     "forgiveness"
+    ]
+   },
+   {
+    "ref": "Al-A'raaf 7:199",
+    "surah": "Al-A'raaf",
+    "surahNo": 7,
+    "ayah": "199",
+    "text": "Keep to forgiveness (O Muhammad), and enjoin kindness, and turn away from the ignorant.",
+    "themes": [
+     "forgiveness"
+    ]
+   },
+   {
+    "ref": "An-Nisaa 4:110",
+    "surah": "An-Nisaa",
+    "surahNo": 4,
+    "ayah": "110",
+    "text": "Yet whoso doeth evil or wrongeth his own soul, then seeketh pardon of Allah, will find Allah Forgiving, Merciful.",
+    "themes": [
+     "forgiveness"
+    ]
+   },
+   {
+    "ref": "Nooh 71:10",
+    "surah": "Nooh",
+    "surahNo": 71,
+    "ayah": "10",
+    "text": "And I have said: Seek pardon of your Lord. Lo! He was ever Forgiving.",
+    "themes": [
+     "forgiveness"
+    ]
+   },
+   {
+    "ref": "Al-Maaida 5:39",
+    "surah": "Al-Maaida",
+    "surahNo": 5,
+    "ayah": "39",
+    "text": "But whoso repenteth after his wrongdoing and amendeth, lo! Allah will relent toward him. Lo! Allah is Forgiving, Merciful.",
+    "themes": [
+     "forgiveness"
+    ]
+   },
+   {
+    "ref": "Hud 11:90",
+    "surah": "Hud",
+    "surahNo": 11,
+    "ayah": "90",
+    "text": "Ask pardon of your Lord and then turn unto Him (repentant). Lo! my Lord is Merciful, Loving.",
+    "themes": [
+     "forgiveness"
+    ]
+   },
+   {
+    "ref": "An-Nisaa 4:149",
+    "surah": "An-Nisaa",
+    "surahNo": 4,
+    "ayah": "149",
+    "text": "If ye do good openly or keep it secret, or forgive evil, lo! Allah is ever Forgiving, Powerful.",
+    "themes": [
+     "forgiveness"
+    ]
+   },
+   {
+    "ref": "Aal-i-Imraan 3:135",
+    "surah": "Aal-i-Imraan",
+    "surahNo": 3,
+    "ayah": "135",
+    "text": "And those who, when they do an evil thing or wrong themselves, remember Allah and implore forgiveness for their sins - Who forgiveth sins save Allah only? - and will not knowingly repeat (the wrong) they did.",
+    "themes": [
+     "forgiveness"
+    ]
+   },
+   {
+    "ref": "An-Noor 24:22",
+    "surah": "An-Noor",
+    "surahNo": 24,
+    "ayah": "22",
+    "text": "And let not those who possess dignity and ease among you swear not to give to the near of kin and to the needy, and to fugitives for the cause of Allah. Let them forgive and show indulgence. Yearn ye not that Allah may forgive you? Allah is Forgiving, Merciful.",
+    "themes": [
+     "forgiveness"
+    ]
+   },
+   {
+    "ref": "Aal-i-Imraan 3:139",
+    "surah": "Aal-i-Imraan",
+    "surahNo": 3,
+    "ayah": "139",
+    "text": "Faint not nor grieve, for ye will overcome them if ye are (indeed) believers.",
+    "themes": [
+     "perseverance",
+     "hope"
+    ]
+   },
+   {
+    "ref": "Muhammad 47:7",
+    "surah": "Muhammad",
+    "surahNo": 47,
+    "ayah": "7",
+    "text": "O ye who believe! If ye help Allah, He will help you and will make your foothold firm.",
+    "themes": [
+     "perseverance"
+    ]
+   },
+   {
+    "ref": "Al-Ankaboot 29:69",
+    "surah": "Al-Ankaboot",
+    "surahNo": 29,
+    "ayah": "69",
+    "text": "As for those who strive in Us, We surely guide them to Our paths, and lo! Allah is with the good.",
+    "themes": [
+     "perseverance"
+    ]
+   },
+   {
+    "ref": "Aal-i-Imraan 3:146",
+    "surah": "Aal-i-Imraan",
+    "surahNo": 3,
+    "ayah": "146",
+    "text": "And with how many a prophet have there been a number of devoted men who fought (beside him). They quailed not for aught that befell them in the way of Allah, nor did they weaken, nor were they brought low. Allah loveth the steadfast.",
+    "themes": [
+     "perseverance"
+    ]
+   },
+   {
+    "ref": "Al-Ahqaf 46:13",
+    "surah": "Al-Ahqaf",
+    "surahNo": 46,
+    "ayah": "13",
+    "text": "Lo! those who say: Our Lord is Allah, and thereafter walk aright, there shall no fear come upon them neither shall they grieve.",
+    "themes": [
+     "perseverance",
+     "faith"
+    ]
+   },
+   {
+    "ref": "Al-Anfaal 8:45",
+    "surah": "Al-Anfaal",
+    "surahNo": 8,
+    "ayah": "45",
+    "text": "O ye who believe! When ye meet an army, hold firm and think of Allah much, that ye may be successful.",
+    "themes": [
+     "perseverance"
+    ]
+   },
+   {
+    "ref": "Fussilat 41:30",
+    "surah": "Fussilat",
+    "surahNo": 41,
+    "ayah": "30",
+    "text": "Lo! those who say: Our Lord is Allah, and afterward are upright, the angels descend upon them, saying: Fear not nor grieve, but hear good tidings of the paradise which ye are promised.",
+    "themes": [
+     "perseverance",
+     "faith"
+    ]
+   },
+   {
+    "ref": "At-Talaaq 65:3",
+    "surah": "At-Talaaq",
+    "surahNo": 65,
+    "ayah": "3",
+    "text": "And will provide for him from (a quarter) whence he hath no expectation. And whosoever putteth his trust in Allah, He will suffice him. Lo! Allah bringeth His command to pass. Allah hath set a measure for all things.",
+    "themes": [
+     "trust"
+    ]
+   },
+   {
+    "ref": "At-Tawba 9:129",
+    "surah": "At-Tawba",
+    "surahNo": 9,
+    "ayah": "129",
+    "text": "Now, if they turn away (O Muhammad) say: Allah sufficeth me. There is no Allah save Him. In Him have I put my trust, and He is Lord of the Tremendous Throne.",
+    "themes": [
+     "trust"
+    ]
+   },
+   {
+    "ref": "Al-Furqaan 25:58",
+    "surah": "Al-Furqaan",
+    "surahNo": 25,
+    "ayah": "58",
+    "text": "And trust thou in the Living One Who dieth not, and hymn His praise. He sufficeth as the Knower of His bondmen's sins,",
+    "themes": [
+     "trust"
+    ]
+   },
+   {
+    "ref": "Ibrahim 14:12",
+    "surah": "Ibrahim",
+    "surahNo": 14,
+    "ayah": "12",
+    "text": "How should we not put our trust in Allah when He hath shown us our ways? We surely will endure the hurt ye do us. In Allah let the trusting put their trust.",
+    "themes": [
+     "trust"
+    ]
+   },
+   {
+    "ref": "Yusuf 12:67",
+    "surah": "Yusuf",
+    "surahNo": 12,
+    "ayah": "67",
+    "text": "And he said: O my sons! Go not in by one gate; go in by different gates. I can naught avail you as against Allah. Lo! the decision rests with Allah only. In Him do I put my trust, and in Him let all the trusting put their trust.",
+    "themes": [
+     "trust"
+    ]
+   },
+   {
+    "ref": "Az-Zumar 39:36",
+    "surah": "Az-Zumar",
+    "surahNo": 39,
+    "ayah": "36",
+    "text": "Will not Allah defend His slave? Yet they would frighten thee with those beside Him. He whom Allah sendeth astray, for him there is no guide.",
+    "themes": [
+     "trust"
+    ]
+   },
+   {
+    "ref": "Hud 11:123",
+    "surah": "Hud",
+    "surahNo": 11,
+    "ayah": "123",
+    "text": "And Allah's is the Invisible of the heavens and the earth, and unto Him the whole matter will be returned. So worship Him and put thy trust in Him. Lo! thy Lord is not unaware of what ye (mortals) do.",
+    "themes": [
+     "trust"
+    ]
+   },
+   {
+    "ref": "Al-Anfaal 8:61",
+    "surah": "Al-Anfaal",
+    "surahNo": 8,
+    "ayah": "61",
+    "text": "And if they incline to peace, incline thou also to it, and trust in Allah. Lo! He, even He, is the Hearer, the Knower.",
+    "themes": [
+     "trust"
+    ]
+   }
+  ]
  }
 }
